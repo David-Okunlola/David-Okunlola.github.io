@@ -2,6 +2,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>David A. Okunlola</title>
+<meta name="claude:search" content="Personal academic homepage of a quantitative social scientist and sociology PhD candidate. Visitors read about research, recent presentations, a filterable publication list, software, teaching and awards, and can open a PDF CV. Clean single-column layout with a portrait, sticky section navigation and serif headings, like a faculty or researcher website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -195,7 +196,7 @@ footer{padding-block:2rem 3rem;border-top:1px solid var(--rule);font-size:.8rem;
       <p class="role">Quantitative social scientist and PhD candidate in Sociology (Demography track), with 15+ peer-reviewed publications and extensive experience analyzing large, complex survey and population-health data.</p>
       <p class="thesis">I turn complex data into <em>credible, decision-relevant evidence</em> on socio-demographic and population health issues, using suitable theories and appropriate quantitative methods.</p>
       <div class="links">
-        <a class="primary" href="https://sites.google.com/view/david-a-okunlola/cv">Curriculum vitae</a>
+        <a class="primary" href="David_Okunlola_CV.pdf" target="_blank" rel="noopener">Curriculum vitae (PDF)</a>
         <a href="https://scholar.google.com/citations?user=gsotYp0AAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://orcid.org/0000-0003-1597-1494">ORCID</a>
         <a href="https://github.com/DaveIpsos">GitHub</a>
@@ -280,7 +281,6 @@ footer{padding-block:2rem 3rem;border-top:1px solid var(--rule);font-size:.8rem;
             <h3 style="margin-top:.4rem">Race-ethnic differences in perceived discrimination and vigilance among foreign-born adults</h3>
             <p class="venue">Southern Demographic Association · with T. Asitibasi, T. Agoben, O. Oluwasanmi, O. Ogundele</p>
             <p class="q">Immigrants are not one group. We compared everyday discrimination and vigilance across Hispanic, Black, Asian, and White foreign-born adults, and tested whether discrimination explains differences in vigilance.</p>
-            <p class="note"><a class="code-link" href="https://github.com/DaveIpsos/Racial-Discrimination">Code: DaveIpsos/Racial-Discrimination</a></p>
           </div>
           <div class="findings">
             <p class="label">What we found · vs. foreign-born NH White</p>
@@ -303,9 +303,9 @@ footer{padding-block:2rem 3rem;border-top:1px solid var(--rule);font-size:.8rem;
 
         <h3 class="sub">Under review &amp; in preparation</h3>
         <ol class="pubs">
+          <li><span class="yr">—</span><div><p class="pt">Structural and intermediary social determinants of self-rated health in Nigeria</p><p class="pa">Nicholson, H. L., Jr., Alawode, O., &amp; <b>Okunlola, D. A.</b></p><p class="pj"><span class="badge" style="margin-left:0">in preparation</span></p></div></li>
           <li><span class="yr">—</span><div><p class="pt">Reducing complex survey data to subpopulations while preserving design-based inference: The svyslim package</p><p class="pa"><b>Okunlola, D. A.</b></p><p class="pj"><i>Stata Journal</i> <span class="badge">under review</span></p></div></li>
-          <li><span class="yr">—</span><div><p class="pt">Empowerment dimensions and multiple high-risk births among married women in Northern Nigeria</p><p class="pa"><b>Okunlola, D. A.</b>, McFarland, M. J., &amp; Taylor, J.</p><p class="pj"><i>Journal of Adolescence and Youth</i> <span class="badge">under review</span></p></div></li>
-          <li><span class="yr">—</span><div><p class="pt">Connected burdens through racial identities: Racial differences in perceived discrimination and vigilance among immigrants in the United States</p><p class="pa"><b>Okunlola, D. A.</b></p><p class="pj"><i>Journal of Race and Social Problems</i> <span class="badge">under review</span></p></div></li>
+          <li><span class="yr">—</span><div><p class="pt">Race-ethnic differences in perceived discrimination and vigilance among foreign-born adults</p><p class="pa"><b>Okunlola, D. A.</b></p><p class="pj"><span class="badge" style="margin-left:0">in preparation</span></p></div></li>
           <li><span class="yr">—</span><div><p class="pt">Are women victims of sexual violence more likely to experience technology-facilitated gender-based violence, or is it the other way around?</p><p class="pa"><b>Okunlola, D. A.</b> et al.</p><p class="pj">Evidence from the 2023 Nigeria DHS <span class="badge">in preparation</span></p></div></li>
           <li><span class="yr">—</span><div><p class="pt">Artificial intelligence as a tool of domestic violence: Regional patterns and policy gaps in sub-Saharan Africa</p><p class="pa"><b>Okunlola, D. A.</b></p><p class="pj">Book chapter <span class="badge">in preparation</span></p></div></li>
           <li><span class="yr">—</span><div><p class="pt">The mediating role of intimate partner violence in the association between marital control and unwanted pregnancy among women of reproductive age</p><p class="pa"><b>Okunlola, D. A.</b> et al.</p><p class="pj">Evidence from the DHS in 23 Countries in Africa <span class="badge">in preparation</span></p></div></li>
@@ -474,26 +474,27 @@ footer{padding-block:2rem 3rem;border-top:1px solid var(--rule);font-size:.8rem;
 const ME = "Okunlola, D. A.";
 const TOPICS = {gbv:"Violence & gender", srh:"Sexual & reproductive health", mch:"Maternal & child health", pop:"Population & social demography"};
 const PUBS = [
- {y:2026,t:"Global, regional, and national burden of HIV/AIDS, 1990–2023, with the estimated burden attributable to intimate partner violence and forecasted impacts of funding cuts through 2030: Results from the Global Burden of Disease Study 2023",a:"Carter, A., Zhang, M., Trejo, B. G., … GBD 2023 HIV Collaborators, incl. Okunlola, D. A.",j:"The Lancet HIV",k:["srh","gbv"]},
- {y:2025,t:"Sexual behaviors and self-reported sexually transmitted infections among male and female youths in Nigeria",a:"Okunlola, D. A., Alawode, O. A., Opara, C. V., & Ajayi, A. I.",j:"BMC Infectious Diseases, 25(1), 1–13",k:["srh"]},
- {y:2024,t:"Multilevel correlates of the severity of intimate partner violence among women in Nigeria: Evidence from the 2018 Nigeria Demographic and Health Survey",a:"Okunlola, D. A.",j:"Journal of Population Research, 42, 3",k:["gbv"]},
- {y:2024,t:"Social capital and postpartum antiretroviral therapy adherence among women living with HIV in the Eastern Cape, South Africa",a:"Adeleye, K. K., Owolabi, E. O., Adeniyi, O. V., Okunlola, D. A., & Ajayi, A. I.",j:"African Journal of AIDS Research, 1–9",k:["mch","srh"]},
- {y:2024,t:"Gender-based violence in the information and communications technology industry in Nigeria",a:"Abdulaziz, B., Okunlola, D. A., Awoyemi, O. P., & Makinde, O. A.",j:"Gender and Behaviour, 22(2), 22633–22643",k:["gbv"]},
- {y:2024,t:"Exposure to family planning messages, feminization of contraception, and the tendency to stigmatize female contraceptive users among partnered men in Northern Nigeria",a:"Okunlola, D. A., Ilesanmi, B. B., Kierian, E. U., & Awoleye, A. F.",j:"The Journal of Men's Studies",k:["srh"]},
- {y:2024,t:"Duration of marriage and the likelihood of spousal violence among involuntarily childless women in Nigeria: Evidence from a national survey",a:"Okunlola, D. A., Adeleye, K., & Ogundele, O. M.",j:"Socius, 10",k:["gbv"]},
- {y:2024,t:"Contextual determinants of the generational continuation of female genital mutilation among women of reproductive age in Nigeria",a:"Oni, T. O., & Okunlola, D. A.",j:"Reproductive Health, 21, 39",k:["gbv","srh"]},
- {y:2023,t:"Exposure to parental violence and self-reported sexual violence among unpartnered adolescent girls in Nigeria: Evidence from a national survey",a:"Okunlola, D. A., Alawode, O. A., Jegede, O. T., & Adeleye, K.",j:"International Journal of Sexual Health, 1–12",k:["gbv"]},
- {y:2023,t:"Internet use, exposure to digital family planning messages, and sexual agency among partnered women in Northern Nigeria: Implications for digital family planning intervention",a:"Okunlola, D. A., Alawode, O. A., Awoleye, A. F., & Ilesanmi, B. B.",j:"Sexual and Reproductive Health Matters, 31(4), 2261681",k:["srh"]},
- {y:2023,t:"COVID-19 challenges and pregnancy desire among married or in-union women in Kano and Lagos States, Nigeria",a:"Okunlola, D. A., & Makinde, O. A.",j:"Development Southern Africa, 1–14",k:["srh","pop"]},
- {y:2023,t:"Mother's education and nutritional status as correlates of child stunting, wasting, underweight, and overweight in Nigeria",a:"Lawal, S. A., Okunlola, D. A., Adegboye, O. A., & Adedeji, I. A.",j:"Nutrition and Health",k:["mch"]},
- {y:2022,t:"Women's and male partners' socio-demographic and economic characteristics associated with contraceptive decision-making in Nigeria",a:"Okunlola, D. A.",j:"BMC Women's Health, 22(1), 1–16",k:["srh"]},
- {y:2022,t:"Rural-urban differentials in the relationship between household wealth index and maternal anemia status in Nigeria",a:"Awoleye, A. F., Alawode, O. A., Chima, V., Okunlola, D. A., & Obiesie, S.",j:"Health Care for Women International, 1–16",k:["mch"]},
- {y:2022,t:"Exploring the hierarchies: Multilevel correlates of child mortality in Nigeria and implications for interventions",a:"Okunlola, D. A., Alawode, O. A., Awoleye, A. F., & Adegboye, O.",j:"Global Social Welfare, 1–9",k:["mch","pop"]},
+ {y:2026,t:"Correlates of high-risk fertility behaviours among married adolescent girls in northern Nigeria: The roles of sexual agency, healthcare accessibility, and participation in self-healthcare decision-making",a:"Okunlola, D. A., McFarland, M. J., & Taylor, J.",j:"International Journal of Adolescence and Youth, 31(1)",k:["srh","mch"],u:"https://doi.org/10.1080/02673843.2026.2761159"},
+ {y:2026,t:"Global, regional, and national burden of HIV/AIDS, 1990–2023, with the estimated burden attributable to intimate partner violence and forecasted impacts of funding cuts through 2030: Results from the Global Burden of Disease Study 2023",a:"Carter, A., Zhang, M., Trejo, B. G., … GBD 2023 HIV Collaborators, incl. Okunlola, D. A.",j:"The Lancet HIV",k:["srh","gbv"],u:"https://doi.org/10.1016/S2352-3018(26)00147-5"},
+ {y:2025,t:"Sexual behaviors and self-reported sexually transmitted infections among male and female youths in Nigeria",a:"Okunlola, D. A., Alawode, O. A., Opara, C. V., & Ajayi, A. I.",j:"BMC Infectious Diseases, 25(1), 1–13",k:["srh"],u:"https://doi.org/10.1186/s12879-025-11836-z"},
+ {y:2024,t:"Multilevel correlates of the severity of intimate partner violence among women in Nigeria: Evidence from the 2018 Nigeria Demographic and Health Survey",a:"Okunlola, D. A.",j:"Journal of Population Research, 42, 3",k:["gbv"],u:"https://doi.org/10.1007/s12546-024-09357-8"},
+ {y:2024,t:"Social capital and postpartum antiretroviral therapy adherence among women living with HIV in the Eastern Cape, South Africa",a:"Adeleye, K. K., Owolabi, E. O., Adeniyi, O. V., Okunlola, D. A., & Ajayi, A. I.",j:"African Journal of AIDS Research, 1–9",k:["mch","srh"],u:"https://doi.org/10.2989/16085906.2024.2337763"},
+ {y:2024,t:"Gender-based violence in the information and communications technology industry in Nigeria",a:"Abdulaziz, B., Okunlola, D. A., Awoyemi, O. P., & Makinde, O. A.",j:"Gender and Behaviour, 22(2), 22633–22643",k:["gbv"],u:"https://ajol.info/index.php/gab/article/view/277401"},
+ {y:2024,t:"Exposure to family planning messages, feminization of contraception, and the tendency to stigmatize female contraceptive users among partnered men in Northern Nigeria",a:"Okunlola, D. A., Ilesanmi, B. B., Kierian, E. U., & Awoleye, A. F.",j:"The Journal of Men's Studies",k:["srh"],u:"https://doi.org/10.1177/10608265241291971"},
+ {y:2024,t:"Duration of marriage and the likelihood of spousal violence among involuntarily childless women in Nigeria: Evidence from a national survey",a:"Okunlola, D. A., Adeleye, K., & Ogundele, O. M.",j:"Socius, 10",k:["gbv"],u:"https://doi.org/10.1177/23780231241285933"},
+ {y:2024,t:"Contextual determinants of the generational continuation of female genital mutilation among women of reproductive age in Nigeria",a:"Oni, T. O., & Okunlola, D. A.",j:"Reproductive Health, 21, 39",k:["gbv","srh"],u:"https://doi.org/10.1186/s12978-024-01778-1"},
+ {y:2023,t:"Exposure to parental violence and self-reported sexual violence among unpartnered adolescent girls in Nigeria: Evidence from a national survey",a:"Okunlola, D. A., Alawode, O. A., Jegede, O. T., & Adeleye, K.",j:"International Journal of Sexual Health, 1–12",k:["gbv"],u:"https://doi.org/10.1080/19317611.2023.2277442"},
+ {y:2023,t:"Internet use, exposure to digital family planning messages, and sexual agency among partnered women in Northern Nigeria: Implications for digital family planning intervention",a:"Okunlola, D. A., Alawode, O. A., Awoleye, A. F., & Ilesanmi, B. B.",j:"Sexual and Reproductive Health Matters, 31(4), 2261681",k:["srh"],u:"https://doi.org/10.1080/26410397.2023.2261681"},
+ {y:2023,t:"COVID-19 challenges and pregnancy desire among married or in-union women in Kano and Lagos States, Nigeria",a:"Okunlola, D. A., & Makinde, O. A.",j:"Development Southern Africa, 1–14",k:["srh","pop"],u:"https://doi.org/10.1080/0376835X.2023.2171367"},
+ {y:2023,t:"Mother's education and nutritional status as correlates of child stunting, wasting, underweight, and overweight in Nigeria",a:"Lawal, S. A., Okunlola, D. A., Adegboye, O. A., & Adedeji, I. A.",j:"Nutrition and Health",k:["mch"],u:"https://pubmed.ncbi.nlm.nih.gov/36591921/"},
+ {y:2022,t:"Women's and male partners' socio-demographic and economic characteristics associated with contraceptive decision-making in Nigeria",a:"Okunlola, D. A.",j:"BMC Women's Health, 22(1), 1–16",k:["srh"],u:"https://doi.org/10.1186/s12905-022-02045-w"},
+ {y:2022,t:"Rural-urban differentials in the relationship between household wealth index and maternal anemia status in Nigeria",a:"Awoleye, A. F., Alawode, O. A., Chima, V., Okunlola, D. A., & Obiesie, S.",j:"Health Care for Women International, 1–16",k:["mch"],u:"https://doi.org/10.1080/07399332.2022.2078327"},
+ {y:2022,t:"Exploring the hierarchies: Multilevel correlates of child mortality in Nigeria and implications for interventions",a:"Okunlola, D. A., Alawode, O. A., Awoleye, A. F., & Adegboye, O.",j:"Global Social Welfare, 1–9",k:["mch","pop"],u:"https://doi.org/10.1007/s40609-022-00225-y"},
  {y:2022,t:"Socio-economic correlates of marital status and marriage timing among adult men in Nigeria",a:"Okunlola, D. A., Makinde, O. A., & Babalola, S.",j:"Journal of Family Issues",k:["pop"],u:"https://doi.org/10.1177/0192513X211059828"},
- {y:2021,t:"Examining the influence of intimate partner violence on fertility planning status among couples: Evidence from the 2018 Nigeria Demographic and Health Survey",a:"Oni, T., Okunlola, D. A., & Oladele, O. I.",j:"Journal of Population and Social Studies, 29",k:["gbv","srh"]},
- {y:2020,t:"Determinants of non-participation in the labor force among women of reproductive age in Nigeria",a:"Okunlola, D. A., Bolarinwa, O. A., Alawode, O. A., & Adetutu, O. M.",j:"African Population Studies, 34(2)",k:["pop"]},
- {y:2020,t:"Socio-demographic, economic, and psychological correlates of risky sexual behavior among sexually active young people in Nigeria",a:"Okunlola, D. A., Alawode, O. A., Bolarinwa, O. A., Agbeja, I. O., & Awoleye, A. F.",j:"Global Journal of Health Science, 12(8), 1–9",k:["srh"]},
- {y:2018,t:"Demographic assessment and adjustment of census age distribution in selected West African countries",a:"Njoku, O. E., Okunlola, D. A., & Adedini, S. A.",j:"African Population Studies, 32(3)",k:["pop"]}
+ {y:2021,t:"Examining the influence of intimate partner violence on fertility planning status among couples: Evidence from the 2018 Nigeria Demographic and Health Survey",a:"Oni, T., Okunlola, D. A., & Oladele, O. I.",j:"Journal of Population and Social Studies, 29",k:["gbv","srh"],u:"https://so03.tci-thaijo.org/index.php/jpss/article/view/248494"},
+ {y:2020,t:"Determinants of non-participation in the labor force among women of reproductive age in Nigeria",a:"Okunlola, D. A., Bolarinwa, O. A., Alawode, O. A., & Adetutu, O. M.",j:"African Population Studies, 34(2)",k:["pop"],u:"https://doi.org/10.11564/34-2-1513"},
+ {y:2020,t:"Socio-demographic, economic, and psychological correlates of risky sexual behavior among sexually active young people in Nigeria",a:"Okunlola, D. A., Alawode, O. A., Bolarinwa, O. A., Agbeja, I. O., & Awoleye, A. F.",j:"Global Journal of Health Science, 12(8), 1–9",k:["srh"],u:"https://ccsenet.org/journal/index.php/gjhs/article/view/0/42892"},
+ {y:2018,t:"Demographic assessment and adjustment of census age distribution in selected West African countries",a:"Njoku, O. E., Okunlola, D. A., & Adedini, S. A.",j:"African Population Studies, 32(3)",k:["pop"],u:"https://aps.journals.ac.za/pub/article/view/1231"}
 ];
 const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
 let active = "all";
@@ -501,7 +502,7 @@ function render(){
   const list = document.getElementById("pubs");
   const rows = PUBS.filter(p => active==="all" || p.k.includes(active));
   list.innerHTML = rows.map(p => {
-    const title = p.u ? `<a href="${p.u}">${esc(p.t)}</a>` : esc(p.t);
+    const title = p.u ? `<a href="${p.u}" target="_blank" rel="noopener">${esc(p.t)}</a>` : esc(p.t);
     const [jn, ...rest] = p.j.split(/,(.+)/);
     return `<li><span class="yr">${p.y}</span><div><p class="pt">${title}</p><p class="pa">${esc(p.a).replace(ME,"<b>"+ME+"</b>")}</p><p class="pj"><i>${esc(jn)}</i>${rest[0]?","+esc(rest[0]):""}</p></div></li>`;
   }).join("");
